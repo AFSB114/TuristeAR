@@ -1,0 +1,4 @@
+repository "TuristeAR/TuristeAR@4673948683353@cloud"
+  path "/"
+    br "/main"
+    co "/main"
